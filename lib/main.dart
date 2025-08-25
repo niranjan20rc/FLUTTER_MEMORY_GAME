@@ -66,7 +66,7 @@ class _MemoryGameState extends State<MemoryGame> {
   void _onCardTap(_CardModel card) async {
     if (_waiting || card.isFlipped || card.isMatched) return;
     setState(() => card.isFlipped = true);
-    
+
     if (_firstFlipped == null) {
       _firstFlipped = card;
     } else {
